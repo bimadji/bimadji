@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="bimadji&#x27;s code pet: resting, 398 contributions this year, 0 of 13 week streak">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="bimadji&#x27;s code pet: young, 401 contributions this year, 1 of 13 week streak">
   <defs>
     <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#061519"/>
@@ -73,14 +73,14 @@
 
     <text x="68" y="56" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#5EEAD4">CODE PET &#183; @BIMADJI</text>
     <g transform="translate(1060, 38)">
-      <rect width="74" height="24" rx="12" fill="#102B31" stroke="#67A8A1" stroke-opacity="0.6"/>
-      <text x="37" y="16" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="800" letter-spacing="1.2" fill="#88B8B2">RESTING</text>
+      <rect width="74" height="24" rx="12" fill="#0D3B38" stroke="#2DD4BF" stroke-opacity="0.6"/>
+      <text x="37" y="16" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="800" letter-spacing="1.2" fill="#5EEAD4">YOUNG</text>
     </g>
 
     
     <ellipse cx="600" cy="264" rx="58" ry="10.5" fill="#02080A" opacity="0.42" class="pet-shadow"/>
 
-    <g class="pet-breathe">
+    <g class="pet-hop">
       <!-- Ears -->
       <path d="M552 144 C544 106, 574 104, 580 136 Z" fill="url(#pet-body)"/>
       <path d="M557 138 C553 117, 571 116, 574 134 Z" fill="#0F766E" opacity="0.75"/>
@@ -103,7 +103,7 @@
       <circle cx="647" cy="175" r="4.8" fill="#ECFDF5" opacity="0.75"/>
       <circle cx="638" cy="217" r="3.6" fill="#0F766E" opacity="0.65"/>
 
-      <path d="M567 188 Q577 196 587 188" fill="none" stroke="#042422" stroke-width="3.2" stroke-linecap="round"/><path d="M613 188 Q623 196 633 188" fill="none" stroke="#042422" stroke-width="3.2" stroke-linecap="round"/><path d="M593 205 Q600 209 607 205" fill="none" stroke="#042422" stroke-width="2.6" stroke-linecap="round"/><text x="654" y="138" font-family="SFMono-Regular,Menlo,monospace" font-size="15" font-weight="700" fill="#5EEAD4" class="pet-zzz">z</text><text x="670" y="120" font-family="SFMono-Regular,Menlo,monospace" font-size="19" font-weight="700" fill="#99F6E4" class="pet-zzz" style="animation-delay:-1.2s">Z</text>
+      <g class="pet-blink"><ellipse cx="577" cy="185" rx="11.5" ry="13.5" fill="#ECFDF5"/><circle cx="579" cy="187" r="7.2" fill="#042422"/><circle cx="582" cy="183" r="2.7" fill="#FFFFFF"/><ellipse cx="623" cy="185" rx="11.5" ry="13.5" fill="#ECFDF5"/><circle cx="621" cy="187" r="7.2" fill="#042422"/><circle cx="624" cy="183" r="2.7" fill="#FFFFFF"/></g><path d="M591 203 Q600 213 609 203" fill="none" stroke="#042422" stroke-width="3.2" stroke-linecap="round"/>
     </g>
 
     <g transform="translate(402.2, 286)"><rect width="85.6" height="27" rx="13.5" fill="#08171B" fill-opacity="0.9" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2"/><rect x="8.0" y="6.0" width="15" height="15" rx="3.5" fill="#5EEAD4"/><text x="15.5" y="16.3" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="800" fill="#042422">PY</text><text x="29" y="17.8" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12" font-weight="700" fill="#ECFDF5">Python</text></g><g transform="translate(497.8, 286)"><rect width="116.0" height="27" rx="13.5" fill="#08171B" fill-opacity="0.9" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2"/><rect x="8.0" y="6.0" width="15" height="15" rx="3.5" fill="#2DD4BF"/><text x="15.5" y="16.3" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="800" fill="#042422">TS</text><text x="29" y="17.8" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12" font-weight="700" fill="#ECFDF5">TypeScript</text></g><g transform="translate(623.8, 286)"><rect width="82.0" height="27" rx="13.5" fill="#08171B" fill-opacity="0.9" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2"/><rect x="8.0" y="6.0" width="15" height="15" rx="3.5" fill="#14B8A6"/><text x="15.5" y="16.3" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" font-weight="800" fill="#042422">DT</text><text x="29" y="17.8" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12" font-weight="700" fill="#ECFDF5">Dart</text></g><g transform="translate(715.8, 286)"><rect width="82.0" height="27" rx="13.5" fill="#08171B" fill-opacity="0.9" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.2"/><rect x="8.0" y="6.0" width="15" height="15" rx="3.5" fill="#99F6E4"/><text x="15.5" y="16.3" text-anchor="middle" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="6.2" font-weight="800" fill="#042422">PHP</text><text x="29" y="17.8" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="12" font-weight="700" fill="#ECFDF5">PHP</text></g>
@@ -111,12 +111,12 @@
   <rect x="40" y="22" width="1120" height="310" rx="14" fill="none" stroke="#2DD4BF" stroke-opacity="0.22"/>
 
   <!-- Bottom telemetry bar -->
-  <text x="64" y="388" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="38" font-weight="700" fill="#ECFDF5">398</text>
-  <text x="142" y="386" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="14.5" font-weight="500" fill="#88B8B2">contributions this year &#183; resting</text>
-  <text x="64" y="415" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#67A8A1">9/52 active weeks to go vivid</text>
+  <text x="64" y="388" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="38" font-weight="700" fill="#ECFDF5">401</text>
+  <text x="142" y="386" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="14.5" font-weight="500" fill="#88B8B2">contributions this year &#183; young</text>
+  <text x="64" y="415" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#67A8A1">10/52 active weeks to go vivid</text>
 
-  <text x="804.0" y="369" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#5EEAD4">STREAK 0/13 WEEKS</text>
-  <rect x="804.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="830.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="856.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="882.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="908.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="934.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="960.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="986.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1012.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1038.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1064.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1090.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1116.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/>
+  <text x="804.0" y="369" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#5EEAD4">STREAK 1/13 WEEKS</text>
+  <rect x="804.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#2DD4BF"/><rect x="830.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="856.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="882.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="908.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="934.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="960.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="986.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1012.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1038.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1064.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1090.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/><rect x="1116.0" y="382" width="20.0" height="12.0" rx="3.5" fill="#0D2329" stroke="#2DD4BF" stroke-opacity="0.18"/>
 
   <text x="1136" y="416" text-anchor="end" font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#67A8A1">@BIMADJI</text>
   <rect x="0.5" y="0.5" width="1199" height="439" rx="15.5" fill="none" stroke="#2DD4BF" stroke-opacity="0.38"/>
